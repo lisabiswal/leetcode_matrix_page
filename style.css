@@ -1,0 +1,56 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  /* height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  background-color: rgb(0, 1, 17);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+  font-weight: 600;
+}
+.hero{
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 2rem;
+  margin: 5rem;
+  background: rgb(178, 152, 244);
+}
+form input{
+  width: 10rem;
+  margin-top: 1.3rem;
+  padding: 10px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+}
+[type="text"]{
+  width: 20rem;
+
+}
+.progress{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.circle{
+  border: 3px solid rgb(7, 90, 79);
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+#submit{
+  background-color: green;
+  border-radius: 10px;
+  color: whitesmoke;
+}
